@@ -35,11 +35,11 @@
 <h3 align="center">Connect with me</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hassandesigns/" title="LinkedIn"><img src="./buttons/linkedin.svg" width="154" height="38" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/hassandesigns/"><img src="./linkedin.svg" width="154" height="38" alt="LinkedIn"></a>
   &nbsp;
-  <a href="mailto:hassanrehman5890@gmail.com" title="Gmail"><img src="./buttons/gmail.svg" width="126" height="38" alt="Gmail"></a>
+  <a href="mailto:hassanrehman5890@gmail.com"><img src="./gmail.svg" width="126" height="38" alt="Gmail"></a>
   &nbsp;
-  <a href="https://wa.me/923190117360" title="WhatsApp"><img src="./buttons/whatsapp.svg" width="164" height="38" alt="WhatsApp"></a>
+  <a href="https://wa.me/923190117360"><img src="./whatsapp.svg" width="164" height="38" alt="WhatsApp"></a>
 </p>
 
 
