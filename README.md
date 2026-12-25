@@ -40,4 +40,19 @@
 
 <hr>
 
+<h3 align="center">GitHub Stats</h3>
+
+<p align="center">
+  <a href="https://github.com/HassanRehmanDesigns?tab=repositories"><img src="https://github-readme-stats-fast.vercel.app/api?username=HassanRehmanDesigns&amp;bg_color=191719&amp;title_color=F58B59&amp;text_color=E6DCD5&amp;icon_color=F26626&amp;border_color=382B29&amp;border_radius=12&amp;disable_animations=true&amp;show_icons=true&amp;hide_rank=true&amp;custom_title=GitHub%20Overview&amp;card_width=480" width="480" alt="Hassan Rehman's public GitHub statistics"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/HassanRehmanDesigns?tab=repositories"><img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=HassanRehmanDesigns&amp;bg_color=191719&amp;title_color=F58B59&amp;text_color=E6DCD5&amp;icon_color=F26626&amp;border_color=382B29&amp;border_radius=12&amp;disable_animations=true&amp;layout=compact&amp;langs_count=6&amp;custom_title=Code%20Languages&amp;card_width=480" width="480" alt="Languages used in public repositories"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/HassanRehmanDesigns?tab=overview"><img src="https://streak-stats.demolab.com/?user=HassanRehmanDesigns&amp;background=191719&amp;border=382B29&amp;stroke=382B29&amp;ring=F26626&amp;fire=F26626&amp;currStreakLabel=F58B59&amp;sideLabels=E6DCD5&amp;dates=B5A8A0&amp;currStreakNum=FBF4ED&amp;sideNums=FBF4ED&amp;border_radius=12&amp;disable_animations=true" width="480" alt="Hassan Rehman's GitHub contributions and streaks"></a>
+</p>
+
+<hr>
 
