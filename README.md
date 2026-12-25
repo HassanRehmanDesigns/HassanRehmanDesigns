@@ -43,21 +43,12 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code" title="VS Code"> &nbsp;
 </p>
 
-<h2>Connect with me</h2>
+<h3 align="center">Connect with me</h3>
 
-<p>
-  <a href="https://wa.me/923190117360" title="WhatsApp">
-    <img src="https://cdn.simpleicons.org/whatsapp/25D366"
-         width="36" height="36" alt="WhatsApp">
-  </a>
+<p align="center">
+  <a href="https://wa.me/923190117360"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="26" height="26" alt="WhatsApp"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:hassanrehman5890@gmail.com" title="Email">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335"
-         width="36" height="36" alt="Gmail">
-  </a>
+  <a href="mailto:hassanrehman5890@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="26" height="26" alt="Gmail"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/hassandesigns/" title="LinkedIn">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linkedin/linkedin-original.svg"
-         width="36" height="36" alt="LinkedIn">
-  </a>
+  <a href="https://www.linkedin.com/in/hassandesigns/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linkedin/linkedin-original.svg" width="26" height="26" alt="LinkedIn"></a>
 </p>
