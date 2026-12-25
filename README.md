@@ -35,10 +35,11 @@
 <h3 align="center">Connect with me</h3>
 
 <p align="center">
-  <a href="https://wa.me/923190117360" title="WhatsApp · +92 319 0117360"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="26" height="26" alt="WhatsApp"></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:hassanrehman5890@gmail.com" title="Email · hassanrehman5890@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="26" height="26" alt="Gmail"></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/hassandesigns/" title="LinkedIn · Hassan Rehman"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linkedin/linkedin-original.svg" width="26" height="26" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/hassandesigns/" title="LinkedIn"><img src="./buttons/linkedin.svg" width="154" height="38" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:hassanrehman5890@gmail.com" title="Gmail"><img src="./buttons/gmail.svg" width="126" height="38" alt="Gmail"></a>
+  &nbsp;
+  <a href="https://wa.me/923190117360" title="WhatsApp"><img src="./buttons/whatsapp.svg" width="164" height="38" alt="WhatsApp"></a>
 </p>
+
 
